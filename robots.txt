@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yqkj0115.github.io/yaoqing-energy-site/sitemap.xml
