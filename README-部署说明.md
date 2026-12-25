@@ -1,4 +1,4 @@
-# 曜擎（上海）能源科技有限公司官网
+# 曜擎（上海）新能源科技有限公司官网
 
 预期网址：https://yqkj0115.github.io/yaoqing-energy-site/
 
